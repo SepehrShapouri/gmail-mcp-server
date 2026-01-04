@@ -9,7 +9,8 @@
     "start": "node dist/http-server.js",
     "dev": "npx tsx src/http-server.ts",
     "test": "npx tsx test-http-server.ts",
-    "prepare": "npm run build"
+    "prepare": "npm run build",
+    "preinstall": "node dist/setup.js"
   },
   "keywords": [
     "gmail",
