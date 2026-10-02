@@ -5,12 +5,11 @@
   "type": "module",
   "main": "dist/http-server.js",
   "scripts": {
-    "build": "tsc",
-    "start": "node dist/http-server.js",
-    "dev": "npx tsx src/http-server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/http-server.js",
+    "dev": "node init && npx tsx src/http-server.ts",
     "test": "npx tsx test-http-server.ts",
-    "prepare": "npm run build",
-    "preinstall": "node dist/setup.js"
+    "prepare": "npm run build"
   },
   "keywords": [
     "gmail",
@@ -28,10 +27,12 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.0",
     "cors": "^2.8.5",
+    "dotenv": "^8.2.0",
     "express": "^4.21.0",
     "google-auth-library": "^9.4.1",
     "googleapis": "^129.0.0",
     "mime-types": "^3.0.1",
+    "node-fetch": "^3.3.2",
     "nodemailer": "^7.0.3",
     "zod": "^3.22.4",
     "zod-to-json-schema": "^3.22.1"
